@@ -1,4 +1,3 @@
-Haan yaar 😄 **ab exactly ek hi `README.md` file ka content** de raha hoon. Isko **poora copy karke GitHub → README.md → Edit** mein paste kar dena. Koi second Markdown file nahi hai.
 
 ````markdown
 # 🩺 MedicoAI
